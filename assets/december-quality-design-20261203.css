@@ -1,0 +1,15 @@
+/* Keep the Spanish controls visible on narrow screens. Its menu icon uses spans. */
+@media (max-width: 360px) {
+  .locale-page .site-header .header-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto 44px;
+    align-items: center;
+    gap: 8px;
+    min-height: 72px;
+  }
+  .locale-page .site-header .brand { min-width: 0; gap: 0; font-size: 16px; }
+  .locale-page .site-header .brand img { display: none; }
+  .locale-page .site-header .site-language-menu { margin-inline-start: 0; }
+  .locale-page .site-header .mobile-menu > summary > .menu-label,
+  .locale-page .site-header .mobile-menu > summary > .menu-lines { display: block; }
+}
