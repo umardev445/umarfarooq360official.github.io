@@ -117,7 +117,7 @@
     form.reset();
     if(tool === 'grades') {
       el('grade-rows').innerHTML='';
-      (example?[{name:'Parcial',grade:'8',weight:'40'},{name:'Trabajo',grade:'7',weight:'30'},{name:'Proyecto',grade:'9',weight:'30'}]:[{}]).forEach(row=>addRow(row));
+      (example?[{name:'Parcial',grade:'5',weight:'40'},{name:'Trabajo',grade:'7',weight:'30'},{name:'Proyecto',grade:'9',weight:'30'}]:[{}]).forEach(row=>addRow(row));
       if(!example) ['current','desired','final-weight'].forEach(id=>{el(id).value='';});
     } else if(tool === 'gpa') {
       el('gpa-rows').innerHTML='';
